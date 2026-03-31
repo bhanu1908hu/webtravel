@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Travel Explorer</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css?family=Poppins" rel="stylesheet">
+
+<style>
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Hero Section */
+.hero {
+  background: url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e") no-repeat center;
+  background-size: cover;
+  min-height: 90vh;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 60px;
+}
+
+/* Destination Cards */
+.card-destination {
+  border: none;
+  overflow: hidden;
+  transition: transform 0.4s, box-shadow 0.4s;
+}
+
+.card-destination img {
+  height: 250px;
+  object-fit: cover;
+}
+
+.card-destination:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+/* Section spacing */
+section {
+  padding: 60px 0;
+}
+
+/* Buttons */
+.btn-custom {
+  background-color: #ff5733;
+  color: white;
+  transition: 0.3s;
+}
+
+.btn-custom:hover {
+  background-color: #c70039;
+  transform: scale(1.05);
+}
+</style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="#">Travel Explorer</a>
+
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse justify-content-end" id="navMenu">
+      <a href="#destinations" class="btn btn-outline-light m-1">Destinations</a>
+      <a href="#about" class="btn btn-outline-light m-1">About</a>
+      <a href="#contact" class="btn btn-outline-light m-1">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero -->
+<div class="hero">
+  <div>
+    <h1>Explore The India🌍</h1>
+    <p>Discover the best places with us</p>
+    <a href="#destinations" class="btn btn-custom btn-lg mt-3">Start Journey</a>
+  </div>
+</div>
+
+<!-- Destinations -->
+<section id="destinations" class="bg-light text-center">
+  <div class="container">
+    <h1 class="mb-5">Top Destinations</h1>
+
+    <div class="row g-4">
+
+      <div class="col-md-4">
+        <div class="card card-destination">
+          <img src="https://images.unsplash.com/photo-1733805569204-41768c7d8c0f?q=80&w=1227&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D">
+          <div class="card-body">
+            <h3>Tirupati</h3>
+            <p> Sri Venkateshwar Swami Temple. </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card card-destination">
+          <img src="images/WhatsApp Image 2026-03-30 at 22.48.39.jpeg">
+          <div class="card-body">
+            <h3>Arunachalam</h3>
+            <p>Lord Shiva as a pillar of fire (Agni Lingam).</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card card-destination">
+          <img src="https://plus.unsplash.com/premium_photo-1697730334419-fba83fe143b7?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D">
+          <div class="card-body">
+            <h3>Munnar</h3>
+            <p>Kashmir of South India.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- About -->
+<section id="about" class="bg-dark text-white text-center">
+  <div class="container">
+    <h1>About Us</h1>
+    <p class="lead">We help you explore the best travel destinations around the world with affordable packages.</p>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="bg-secondary text-white text-center">
+  <div class="container">
+    <h1>Contact Us</h1>
+
+    <form class="mt-4">
+      <input class="form-control mb-3" type="text" placeholder="Your Name" required>
+      <input class="form-control mb-3" type="email" placeholder="Email" required>
+      <textarea class="form-control mb-3" placeholder="Message"></textarea>
+      <button class="btn btn-light w-100">Send</button>
+    </form>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-dark text-white text-center p-3">
+  <p>© 2026 Travel Explorer</p>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
